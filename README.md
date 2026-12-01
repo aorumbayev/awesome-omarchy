@@ -116,6 +116,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [live-wallpaper-for-omarchy-linux](https://github.com/daurydicaprio/live-wallpaper-for-omarchy-linux) - A robust script to manage and cycle through live video wallpapers on Omarchy/Hyprland.
 - [omacal](https://github.com/x3me/omacal) - Desktop calendar for Google, iCloud and CalDAV with live Omarchy theming, a bar widget, and a CLI for terminals and agents.
 - [omaclip](https://github.com/rhemvi/omaclip) - A clipboard manager with cross-device sync and hot theme reloading.
+- [OmaDeck](https://github.com/Mohsintl/omadeck) - Turns a phone or tablet into a touch deck and voice remote for Omarchy, with workspaces, typing, and app launching.
 - [omarchist](https://github.com/tahayvr/omarchist) - GUI app for Omarchy with visual theme designer built with Tauri/Rust/Svelte.
 - [omarchpods](https://github.com/tomycostantino/omarchpods) - TUI for monitoring AirPods and other Bluetooth headphones with battery status and device info.
 - [omarchy-ai](https://github.com/mitkox/omarchy-ai) - AI-powered enhancements and tools for Omarchy.
@@ -147,6 +148,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Pacsea](https://github.com/Firstp1ck/Pacsea) - Rust TUI for browsing and queueing pacman/AUR packages, inspired by Omarchy's installer.
 - [Phantomat](https://github.com/kaolti/phantomat) - Zoomable infinite-canvas window manager for Hyprland with a curved-lens overview and jump-to-window navigation.
 - [renCal](https://github.com/t4t5/rencal) - Modern desktop calendar built for Omarchy that syncs with Google, iCloud, Outlook and CalDAV.
+- [snote](https://github.com/donnishcomau/snote) - Unofficial keyboard-driven client for Automattic's Simplenote, syncing via Simperium and rendering with your terminal's own ANSI colours.
 - [tema](https://github.com/bjarneo/tema) - Modern Omarchy theming UI with live previews and presets.
 - [waybar-themes](https://github.com/HANCORE-linux/waybar-themes) - Collection of Waybar themes with various styles and combinations for Omarchy.
 - [wayscriber](https://github.com/devmobasa/wayscriber) - Instant on-screen annotations and markup for Wayland, ZoomIt-inspired.
@@ -230,6 +232,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [omarchy-firesky-theme](https://github.com/bjarneo/omarchy-firesky-theme) - Fire-lit sky inspired theme for deep focus.
 - [omarchy-flexoki-dark-theme](https://github.com/euandeas/omarchy-flexoki-dark-theme) - Flexoki color palette adaptation.
 - [omarchy-flexoki-light-theme](https://github.com/euandeas/omarchy-flexoki-light-theme) - Light version of Flexoki color palette.
+- [omarchy-flower-fruit-mountain-theme](https://github.com/monkeyking-hq/omarchy-flower-fruit-mountain-theme) - Animated dark theme inspired by Flower-Fruit Mountain with obsidian backgrounds and amber and peach accents.
 - [omarchy-forest-green-theme](https://github.com/abhijeet-swami/omarchy-forest-green-theme) - Nature-inspired forest green color scheme.
 - [omarchy-frost-theme](https://github.com/bjarneo/omarchy-frost-theme) - Simple, elegant theme inspired by the serene beauty of frost patterns.
 - [omarchy-frutiger-aero](https://github.com/VECTORG99/omarchy-frutiger-aero) - Frutiger Aero theme with 6 EWW desktop widgets, liquid glass aesthetics, celestial gradients, and light/dark support.
