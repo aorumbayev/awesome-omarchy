@@ -71,7 +71,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Omaland](https://github.com/bobby-nicholas/omaland) - Live-preview panel for editing Hyprland look-and-feel from the Omarchy menu.
 - [Omalibre](https://github.com/AlexZeitler/omalibre) - Bookshelf plugin for recently read books on Omarchy.
 - [Omamail](https://github.com/huacnlee/omamail) - Native Gmail and IMAP client for Omarchy.
-- [omaplug](https://github.com/fross100/omaplug) - Standalone manager to enable, update, install, and remove Omarchy plugins.
+- [omaplug](https://github.com/huey-holdings-llc/omaplug) - Manage Omarchy plugins from the bar: toggle, update, install, and remove them.
 - [OmaProton VPN](https://github.com/grichard99/omaproton-vpn) - Proton VPN bar widget for Omarchy Quattro with one-click connect, a world map of cities, Kill Switch, NetShield, Always On, and split tunneling.
 - [Omarchy Power Manager](https://github.com/onlyVishesh/omarchy-power-manager) - Advanced battery controller with dynamic profile switching, smart thresholds, and native hibernation support.
 - [Omarchy Spotify](https://github.com/stappmus/Omarchy-Spotify) - Native Quickshell Spotify client themed for Omarchy.
@@ -202,7 +202,6 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [omarchy-akane-theme](https://github.com/Grenish/omarchy-akane-theme) - Akane theme with Japanese-inspired colors.
 - [omarchy-all-hallows-eve-theme](https://github.com/guilhermetk/omarchy-all-hallows-eve-theme) - Dark Halloween-inspired theme with spooky aesthetics.
 - [omarchy-amberbyte-theme](https://github.com/tahfizhabib/omarchy-amberbyte-theme) - Modern, animated, and minimal theme with amber accents.
-- [omarchy-anonymous-theme](https://github.com/j4v3l/omarchy-anonymous-theme) - Minimalist monochrome modern theme.
 - [omarchy-arc-blueberry](https://github.com/vale-c/omarchy-arc-blueberry) - Arc Blueberry inspired colors tailored for Omarchy.
 - [omarchy-archriot-theme](https://github.com/CyphrRiot/omarchy-archriot-theme) - ArchRiot theme for Omarchy by CyphrRiot.
 - [omarchy-ash-theme](https://github.com/bjarneo/omarchy-ash-theme) - Subtle ash-gray color scheme.
