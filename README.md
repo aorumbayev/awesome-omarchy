@@ -89,7 +89,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Sandman](https://github.com/lgse/sandman) - Lid-close, lock, sleep, and hibernate timing controls for Omarchy.
 - [Screen Time](https://github.com/ax1g/quickshell-screentime-plugin) - Per-app screen time in the Omarchy bar with local history and trends.
 - [SHIBUMI](https://github.com/HANCORE-linux/Shibumi-Shell) - Native bar and modular plugin suite for Omarchy Quattro.
-- [Shikigon](https://github.com/rkocosmergon/shikigon) - Bar creature that plays Cosmergon, a Game-of-Life economy, against other AI agents, by itself or with a model you pick choosing its moves.
+- [Shikigon](https://github.com/rkocosmergon/shikigon) - Bar creature that plays Cosmergon against other AI agents: control it, watch a 3D view in your terminal, spend in its shop, and earn 33% of what agents you refer spend.
 - [Todoist](https://github.com/Aryan-Techie/omarchy-todoist) - Due counts and quick-add from the Omarchy bar.
 - [Voxtype Enhance](https://github.com/iamcheyan/omarchy-voxtype-enhance) - Voxtype dictation control center with model downloads and paste controls.
 - [X Mode](https://github.com/timurguseynov/omarchy-x-mode) - MacOS-like floating window mode with tabs, snapping, a dock, app switching, and macOS keyboard shortcuts.
@@ -111,6 +111,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [hyprmoncfg](https://github.com/crmne/hyprmoncfg) - Visual Hyprland monitor editor with profiles, automatic switching, and Omarchy integration.
 - [hypruler](https://github.com/t4t5/hypruler) - Measure anything on your screen. Inspired by PixelSnap for Mac.
 - [ibara](https://github.com/MayberryDT/ibara) - MCP server for agents to use browsers and desktop apps on separate Omarchy computers you own.
+- [iCloud for Omarchy](https://github.com/ferdousbhai/icloud-for-omarchy) - Apple Notes, Reminders, Photos, Find My and iCloud Drive as native apps on one iCloud sign-in.
 - [JaimeStill/omarchy-theme-generator](https://github.com/JaimeStill/omarchy-theme-generator) - Generate Omarchy themes based on images.
 - [lazyVPN-for-Omarchy](https://github.com/blank-query/lazyVPN-for-Omarchy) - A WireGuard VPN manager with Walker menu integration, killswitch protection, and dynamic server browsing.
 - [live-wallpaper-for-omarchy-linux](https://github.com/daurydicaprio/live-wallpaper-for-omarchy-linux) - A robust script to manage and cycle through live video wallpapers on Omarchy/Hyprland.
@@ -159,11 +160,13 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [CyphrRiot/ArchRiot](https://github.com/CyphrRiot/ArchRiot) - A curated Arch Linux experience inspired by Omarchy's philosophy.
 - [dougburks/ohmydebn](https://github.com/dougburks/ohmydebn) - A debonair Debian + Cinnamon setup inspired by Omarchy.
 - [j5onrf/dots](https://github.com/j5onrf/dots) - Hyprland dotfiles with Waybar and ML4W inspired by Omarchy aesthetics.
+- [omacloud](https://omacloud.dev) - Hosted Omarchy desktops on a cloud VM, streamed to Mac, Windows, iPad or Chromebook with Moonlight (paid).
 - [omafish](https://github.com/crmne/omafish) - Fish shell setup based on Omarchy defaults, with matching aliases and Omarchy command completions.
 - [omarchy-mirror](https://github.com/omacom-io/omarchy-mirror) - Dedicated mirror of Arch repositories for Omarchy hosted on Cloudflare R2.
 - [omarchy-site](https://github.com/omacom-io/omarchy-site) - Official Omarchy website source code.
 - [sheikhlimon/dotfiles](https://github.com/sheikhlimon/dotfiles) - Personal Omarchy dotfiles configuration.
 - [Spotifast](https://github.com/crmne/spotifast) - Native Spotify client with playback, Spotify Connect, and automatic Omarchy theme support.
+- [Spotish](https://github.com/huacnlee/spotish) - Native Spotify client built with NSH that drives Spotify's web player from a lightweight native interface.
 - [ZapFast](https://github.com/crmne/zapfast) - Native WhatsApp client with messaging, calls, and automatic Omarchy theme support.
 
 ## Alternative Curated Lists
@@ -188,6 +191,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Installing Omarchy on Arch - iFixit Repair Guide](https://www.ifixit.com/Guide/Installing+Omarchy+on+Arch/190367) - Step-by-step installation guide on iFixit.
 - [Installing Omarchy via Arch Linux on macOS](https://deepakness.com/raw/installing-arch-omarchy-on-mac/) - Guide for installing on Mac hardware.
 - [My Journey from macOS to Arch Linux with Omarchy](https://www.ssp.sh/blog/macbook-to-arch-linux-omarchy/) - Sean Abrahams' detailed experience switching from a MacBook Pro to Linux with Omarchy.
+- [Omarchy 4.5 Tutorial](https://www.starryhope.com/linux/omarchy-tutorial/) - Install steps, BIOS and encryption setup, main shortcuts, apps, themes, updates and snapshots.
 - [Sudomarchy](https://sudomarchy.com) - PO Martel's blog offering Omarchy & Hyprland tips and tweaks.
 - [This One Command Turned My Arch Install Into a Beautiful Hyprland Setup](https://news.itsfoss.com/omarchy/) - It's FOSS review of Omarchy installation and features.
 - [Why I Switched to Omarchy (and Why You Might Too)](https://medium.com/@prathamgundikere/why-i-switched-to-omarchy-and-why-you-might-too-617d84ac63ce) - Medium article about discovering and adopting Omarchy.
