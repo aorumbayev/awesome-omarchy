@@ -2,9 +2,10 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Discover standout Omarchy themes, curated Hyprland setups, and developer tooling for modern Arch Linux desktops.">
-  <meta name="keywords" content="omarchy, arch linux, hyprland, arch linux themes, hyprland themes, omarchy tools, omarchy resources, hyprland configuration, arch linux hyprland">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Discover standout Omarchy themes, Quattro plugins, curated Hyprland setups, and developer tooling for modern Arch Linux desktops.">
+  <meta name="keywords" content="omarchy, arch linux, hyprland, arch linux themes, hyprland themes, omarchy plugins, omarchy tools, omarchy resources, hyprland configuration">
   <meta name="author" content="Awesome Omarchy Community">
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
   <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
@@ -12,41 +13,46 @@
   <link rel="canonical" href="https://awesome-omarchy.com/">
   <meta name="theme-color" content="#1a1b26" id="themeColorMeta">
   <script>
-    // Restore saved theme before first paint; unknown values just fall back to :root
+    // Restore saved theme & browser chrome color before first paint
     (function () {
       var t = localStorage.getItem('theme');
-      if (t) document.documentElement.dataset.theme = t;
+      var colors = { 'tokyo-night': '#1a1b26', dracula: '#282a36', nord: '#2e3440', 'osaka-jade': '#111c18' };
+      if (t && t !== 'tokyo-night') document.documentElement.dataset.theme = t;
+      if (t && colors[t]) {
+        var meta = document.getElementById('themeColorMeta');
+        if (meta) meta.content = colors[t];
+      }
     })();
   </script>
 
   <!-- Open Graph Meta Tags -->
-  <meta property="og:title" content="Awesome Omarchy - Curated Arch Linux/Hyprland Themes & Tools">
-  <meta property="og:description" content="Explore the best Omarchy themes, Hyprland configurations, and productivity tools for a polished Arch Linux desktop.">
+  <meta property="og:title" content="Awesome Omarchy — Curated Arch Linux & Hyprland Themes, Plugins & Tools">
+  <meta property="og:description" content="Unofficial community directory of Omarchy themes, Quattro plugins, Hyprland configurations, and developer tools for Arch Linux.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://awesome-omarchy.com/">
   <meta property="og:site_name" content="Awesome Omarchy">
   <meta property="og:locale" content="en_US">
-  <meta property="og:image" content="https://awesome-omarchy.com/opengraph-image.svg">
-  <meta property="og:image:secure_url" content="https://awesome-omarchy.com/opengraph-image.svg">
+  <meta property="og:image" content="https://awesome-omarchy.com/opengraph-image.png">
+  <meta property="og:image:secure_url" content="https://awesome-omarchy.com/opengraph-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:type" content="image/svg+xml">
-  <meta property="og:image:alt" content="Awesome Omarchy - curated Omarchy themes and tools banner">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="Awesome Omarchy — Tokyo Night Hyprland desktop showcasing curated Omarchy themes, plugins, and developer tools">
 
-  <!-- Twitter Card Meta Tags -->
+  <!-- Twitter / X Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Awesome Omarchy - Curated Arch Linux/Hyprland Themes & Tools">
-  <meta name="twitter:description" content="Explore the best Omarchy themes, Hyprland configurations, and productivity tools for a polished Arch Linux desktop.">
-  <meta name="twitter:image" content="https://awesome-omarchy.com/opengraph-image.svg">
-  <meta name="twitter:image:alt" content="Awesome Omarchy - curated Omarchy themes and tools banner">
+  <meta name="twitter:title" content="Awesome Omarchy — Curated Arch Linux & Hyprland Themes, Plugins & Tools">
+  <meta name="twitter:description" content="Unofficial community directory of Omarchy themes, Quattro plugins, Hyprland configurations, and developer tools for Arch Linux.">
+  <meta name="twitter:image" content="https://awesome-omarchy.com/opengraph-image.png">
+  <meta name="twitter:image:alt" content="Awesome Omarchy — Tokyo Night Hyprland desktop showcasing curated Omarchy themes, plugins, and developer tools">
   <meta name="twitter:site" content="@aorumbayev">
   <meta name="twitter:creator" content="@aorumbayev">
   <meta name="twitter:url" content="https://awesome-omarchy.com/">
 
-  <title>Awesome Omarchy - Curated Arch Linux/Hyprland Themes & Tools</title>
-  <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="alternate icon" href="favicon.svg">
-  <link rel="apple-touch-icon" href="favicon.svg">
+  <title>Awesome Omarchy — Curated Arch Linux &amp; Hyprland Themes, Plugins &amp; Tools</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
@@ -57,30 +63,30 @@
     "@context": "https://schema.org",
     "@type": "WebSite",
     "name": "Awesome Omarchy",
-    "description": "Discover standout Omarchy themes, curated Hyprland setups, and developer tooling for modern Arch Linux desktops.",
+    "description": "Unofficial community directory of Omarchy themes, Quattro plugins, curated Hyprland setups, and developer tooling for modern Arch Linux desktops.",
     "url": "https://awesome-omarchy.com/",
     "potentialAction": {
       "@type": "SearchAction",
       "target": "https://awesome-omarchy.com/?q={search_term_string}",
       "query-input": "required name=search_term_string"
     },
-    "keywords": ["Omarchy themes", "Hyprland configuration", "Arch Linux setup", "Omarchy tools", "Hyprland resources"],
+    "keywords": ["Omarchy themes", "Omarchy plugins", "Hyprland configuration", "Arch Linux setup", "Omarchy tools"],
     "author": { "@type": "Organization", "name": "Awesome Omarchy Community" },
     "publisher": {
       "@type": "Organization",
       "name": "Awesome Omarchy",
       "url": "https://awesome-omarchy.com/",
-      "logo": { "@type": "ImageObject", "url": "https://awesome-omarchy.com/favicon.svg" }
+      "logo": { "@type": "ImageObject", "url": "https://awesome-omarchy.com/apple-touch-icon.png", "width": 180, "height": 180 }
     }
   }
   </script>
 
   <style>
     :root {
-      /* Tokyo Night (omarchy themes/tokyo-night/colors.toml) */
+      /* Tokyo Night (omarchy themes/tokyo-night/colors.toml) — WCAG AA verified */
       --bg: #1a1b26;
       --panel: #24283b;
-      --panel2: #292e42;
+      --panel2: #2f3549;
       --line: #3b4261;
       --selection: #364a82;
       --fg: #c0caf5;
@@ -92,46 +98,48 @@
       --green: #9ece6a;
       --yellow: #e0af68;
       --red: #f7768e;
-      --backdrop: rgba(20, 24, 33, 0.8);
+      --backdrop: rgba(14, 17, 24, 0.82);
+      --radius-ui: 6px;
+      --radius-bar: 4px;
     }
     [data-theme="dracula"] {
-      /* Dracula spec palette (draculatheme.com) */
+      /* Dracula palette with WCAG AA >= 4.5:1 muted contrast */
       --bg: #282a36;
       --panel: #343746;
       --panel2: #44475a;
-      --line: #44475a;
+      --line: #4b4f64;
       --selection: #44475a;
       --fg: #f8f8f2;
       --fg-dim: #d8d8d2;
-      --muted: #6272a4;
+      --muted: #9aa7d6;
       --blue: #bd93f9;
       --teal: #8be9fd;
       --magenta: #ff79c6;
       --green: #50fa7b;
       --yellow: #f1fa8c;
       --red: #ff5555;
-      --backdrop: rgba(16, 17, 22, 0.8);
+      --backdrop: rgba(16, 17, 22, 0.82);
     }
     [data-theme="nord"] {
-      /* Nord (omarchy themes/nord/colors.toml) */
+      /* Nord palette with WCAG AA >= 4.5:1 contrast on bg and panel */
       --bg: #2e3440;
       --panel: #3b4252;
-      --panel2: #434c5e;
-      --line: #4c566a;
+      --panel2: #4c566a;
+      --line: #546076;
       --selection: #434c5e;
-      --fg: #d8dee9;
-      --fg-dim: #adb5c4;
-      --muted: #616e88;
-      --blue: #81a1c1;
+      --fg: #eceff4;
+      --fg-dim: #d8dee9;
+      --muted: #a3b1c8;
+      --blue: #99bce0;
       --teal: #88c0d0;
-      --magenta: #b48ead;
+      --magenta: #d4afd0;
       --green: #a3be8c;
       --yellow: #ebcb8b;
-      --red: #bf616a;
-      --backdrop: rgba(25, 28, 35, 0.8);
+      --red: #d0727c;
+      --backdrop: rgba(25, 28, 35, 0.82);
     }
     [data-theme="osaka-jade"] {
-      /* Osaka Jade (omarchy themes/osaka-jade/colors.toml) */
+      /* Osaka Jade palette with WCAG AA >= 4.5:1 magenta on panel */
       --bg: #111c18;
       --panel: #23372b;
       --panel2: #32473b;
@@ -139,76 +147,78 @@
       --selection: #32473b;
       --fg: #f7e8b2;
       --fg-dim: #c1c497;
-      --muted: #81b8a8;
+      --muted: #8ec4b4;
       --blue: #2dd5b7;
       --teal: #8cd3cb;
-      --magenta: #d2689c;
+      --magenta: #ea92be;
       --green: #63b07a;
       --yellow: #e5c736;
-      --red: #ff5345;
-      --backdrop: rgba(9, 15, 13, 0.8);
+      --red: #ff695c;
+      --backdrop: rgba(9, 15, 13, 0.82);
     }
+
     * { margin: 0; padding: 0; box-sizing: border-box; }
     ::selection { background: var(--selection); }
-    html { scroll-behavior: smooth; }
+    html {
+      scroll-behavior: smooth;
+      text-size-adjust: 100%;
+    }
+    html:has(dialog[open]) { overflow: hidden; }
     body {
       background: var(--bg);
       color: var(--fg);
-      font-family: 'JetBrains Mono', ui-monospace, 'Courier New', monospace;
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
       font-size: 14px;
       line-height: 1.7;
-      transition: background-color 0.25s, color 0.25s;
+      min-block-size: 100dvh;
+      transition: background-color 0.2s ease, color 0.2s ease;
+      -webkit-font-smoothing: antialiased;
     }
-    a { color: var(--blue); }
+    a { color: var(--blue); text-underline-offset: 0.22em; }
     :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: 2px; }
 
     .skip-link {
-      position: absolute;
+      position: fixed;
       left: -999px;
       top: 0.5rem;
-      background: var(--panel);
-      color: var(--fg);
+      background: var(--blue);
+      color: var(--bg);
+      font-weight: 700;
       padding: 0.5rem 1rem;
-      border-radius: 6px;
-      z-index: 10;
+      border-radius: var(--radius-ui);
+      text-decoration: none;
+      z-index: 100;
     }
     .skip-link:focus { left: 0.5rem; }
 
-    .wrap { max-width: 800px; margin: 0 auto; padding: 2rem 1.25rem 5rem; }
+    .wrap {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 0 max(1.1rem, env(safe-area-inset-right)) 5rem max(1.1rem, env(safe-area-inset-left));
+    }
 
-    /* top actions */
+    /* mobile sticky action bar */
     .top-actions {
+      position: sticky;
+      top: 0;
+      z-index: 20;
       display: flex;
       flex-wrap: nowrap;
       align-items: center;
-      justify-content: flex-end;
-      gap: 0.5rem;
-      margin-bottom: 2.5rem;
+      justify-content: space-between;
+      gap: 0.4rem;
+      margin: 0 calc(max(1.1rem, env(safe-area-inset-left)) * -1) 1.75rem;
+      padding: 0.5rem max(1.1rem, env(safe-area-inset-right)) 0.5rem max(1.1rem, env(safe-area-inset-left));
+      background: color-mix(in srgb, var(--bg) 90%, transparent);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
     }
-    @media (max-width: 1023px) {
-      .top-actions {
-        justify-content: space-between;
-        gap: 0.3rem;
-      }
-      .top-actions .btn {
-        font-size: 11px;
-        padding: 0.22rem 0.5rem;
-        gap: 0.25rem;
-        flex: 0 1 auto;
-      }
-      .top-actions .js-theme {
-        min-width: 0;
-        flex: 0 1 auto;
-      }
-      .top-actions .btn kbd { padding: 0 0.22rem; }
-      .top-actions .js-theme-name {
-        overflow: hidden;
-        text-overflow: ellipsis;
-        min-width: 0;
-      }
-    }
-    @media (max-width: 360px) {
-      .top-actions .btn { font-size: 10px; padding: 0.18rem 0.4rem; }
+    .top-actions-group {
+      display: flex;
+      align-items: center;
+      gap: 0.35rem;
+      min-width: 0;
     }
     .btn {
       font: inherit;
@@ -216,41 +226,55 @@
       color: var(--fg-dim);
       background: transparent;
       border: 1px solid var(--line);
-      border-radius: 999px;
-      padding: 0.35rem 0.95rem;
+      border-radius: var(--radius-ui);
+      padding: 0 0.75rem;
+      min-block-size: 44px;
       text-decoration: none;
       cursor: pointer;
-      transition: border-color 0.2s, color 0.2s;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
       display: inline-flex;
       align-items: center;
-      gap: 0.45rem;
+      justify-content: center;
+      gap: 0.4rem;
       white-space: nowrap;
     }
-    .btn:hover { color: var(--fg); border-color: var(--blue); }
+    .btn:hover { color: var(--fg); border-color: var(--blue); background: color-mix(in srgb, var(--panel) 50%, transparent); }
     .btn kbd {
       font: inherit;
       color: var(--blue);
       border: 1px solid var(--line);
-      border-radius: 4px;
-      padding: 0 0.35rem;
-      line-height: 1.4;
+      border-radius: 3px;
+      padding: 0 0.3rem;
+      line-height: 1.35;
     }
     .btn .stars { color: var(--yellow); }
     .btn .stars::before { content: '★ '; }
+    .btn-top[hidden] { display: none; }
+
+    @media (hover: none) {
+      .btn kbd { display: none; }
+    }
+    @media (max-width: 420px) {
+      .top-actions .btn { font-size: 11.5px; padding: 0 0.55rem; gap: 0.3rem; }
+      .top-actions .js-theme-name { max-width: 7ch; overflow: hidden; text-overflow: ellipsis; }
+    }
 
     /* header */
-    .prompt { color: var(--muted); margin-bottom: 0.25rem; overflow-wrap: break-word; }
+    .prompt { color: var(--muted); margin-bottom: 0.25rem; overflow-wrap: break-word; font-size: 13px; }
     .prompt .user { color: var(--green); }
     .prompt .path { color: var(--magenta); }
     h1 {
       font-size: clamp(1.7rem, 6vw, 2.5rem);
       font-weight: 700;
       letter-spacing: -0.03em;
+      line-height: 1.15;
       margin-bottom: 0.75rem;
+      text-wrap: balance;
     }
     h1 .cursor {
       display: inline-block;
-      width: 0.55em; height: 1.05em;
+      width: 0.5em;
+      height: 1em;
       background: var(--blue);
       vertical-align: text-bottom;
       margin-left: 0.15em;
@@ -260,72 +284,139 @@
     @media (prefers-reduced-motion: reduce) {
       html { scroll-behavior: auto; }
       h1 .cursor { animation: none; }
-      * { transition: none !important; }
+      * { transition: none !important; animation: none !important; }
     }
-    .tagline { color: var(--muted); max-width: 58ch; margin-bottom: 2.25rem; }
-    .tagline em { color: var(--blue); font-style: normal; }
+    .tagline {
+      color: var(--muted);
+      max-width: 64ch;
+      margin-bottom: 2rem;
+      text-wrap: pretty;
+    }
+    .tagline a { color: var(--blue); text-decoration: none; }
+    .tagline a:hover { text-decoration: underline; }
 
     /* install */
+    .install-block { margin-bottom: 2.75rem; }
     .tabs { display: flex; gap: 0.25rem; margin-bottom: 0.5rem; flex-wrap: wrap; }
     .tab-btn {
       font: inherit;
       font-size: 12px;
       background: transparent;
       border: 1px solid transparent;
-      border-radius: 6px;
-      padding: 0.2rem 0.7rem;
+      border-radius: var(--radius-ui);
+      min-block-size: 44px;
+      padding: 0 0.85rem;
       color: var(--muted);
       cursor: pointer;
+      transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
     }
     .tab-btn:hover { color: var(--fg); }
     .tab-btn[aria-selected="true"] { color: var(--yellow); border-color: var(--line); background: var(--panel); }
     .tab-pane[hidden] { display: none; }
+    .tab-pane:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; border-radius: var(--radius-ui); }
     .install {
       border: 1px solid var(--line);
-      border-radius: 8px;
-      padding: 0.75rem 0.9rem;
+      border-radius: var(--radius-ui);
+      padding: 0.35rem 0.5rem 0.35rem 0.9rem;
+      background: color-mix(in srgb, var(--panel) 35%, transparent);
       display: flex;
       align-items: center;
-      gap: 0.7rem;
+      gap: 0.65rem;
     }
-    .install .dollar { color: var(--blue); user-select: none; }
-    .install code { color: var(--fg); flex: 1; overflow-x: auto; white-space: nowrap; scrollbar-width: none; }
+    .install .dollar { color: var(--blue); user-select: none; flex-shrink: 0; }
+    .install code {
+      color: var(--fg);
+      flex: 1;
+      min-width: 0;
+      overflow-x: auto;
+      white-space: nowrap;
+      scrollbar-width: thin;
+      padding: 0.35rem 0;
+    }
     .copy-btn {
       font: inherit;
       font-size: 12px;
       color: var(--muted);
       background: transparent;
       border: none;
+      border-radius: var(--radius-bar);
+      min-block-size: 44px;
+      min-inline-size: 44px;
+      padding: 0 0.55rem;
       cursor: pointer;
       flex-shrink: 0;
+      transition: color 0.15s ease;
     }
     .copy-btn:hover { color: var(--blue); }
-    .install-note { color: var(--muted); font-size: 12px; margin: 0.5rem 0 3rem 0.15rem; }
+    .install-note {
+      color: var(--muted);
+      font-size: 12px;
+      margin: 0.55rem 0 0 0.15rem;
+      text-wrap: pretty;
+    }
     .install-note code { color: var(--yellow); }
+    .install-note a { color: var(--magenta); text-decoration: none; }
+    .install-note a:hover { color: var(--blue); text-decoration: underline; }
 
     /* toc */
-    .toc { margin-bottom: 3rem; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; padding: 0; list-style: none; }
-    .toc a { color: var(--magenta); text-decoration: none; font-size: 13px; }
-    .toc a::before { content: '// '; color: var(--muted); }
+    .toc {
+      margin-bottom: 2.75rem;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem 1.35rem;
+      padding: 0;
+      list-style: none;
+    }
+    .toc a {
+      color: var(--magenta);
+      text-decoration: none;
+      font-size: 13px;
+      display: inline-flex;
+      align-items: baseline;
+      gap: 0.3rem;
+      padding: 0.25rem 0;
+    }
+    .toc a::before { content: '//'; color: var(--muted); }
     .toc a:hover { color: var(--blue); text-decoration: underline; }
-    .toc a .n { color: var(--muted); }
+    .toc a .n { color: var(--muted); font-size: 12px; }
 
     /* sections */
+    main:focus { outline: none; }
     section { margin-bottom: 3rem; }
+    section.is-archived { opacity: 0.72; }
+    section.is-archived:hover { opacity: 0.92; }
     h2 {
       font-size: 1rem;
       font-weight: 500;
       color: var(--blue);
-      margin-bottom: 1rem;
+      margin-bottom: 0.75rem;
       display: flex;
       align-items: baseline;
       gap: 0.6rem;
-      scroll-margin-top: 1.5rem;
+      scroll-margin-top: 4.25rem;
+      text-wrap: balance;
     }
     h2::before { content: '##'; color: var(--muted); font-weight: 400; }
     h2 .count { color: var(--muted); font-weight: 400; font-size: 12px; }
-    section ul { list-style: none; }
-    section li { padding: 0.3rem 0; display: flex; align-items: baseline; gap: 0.75rem; }
+    .section-intro {
+      color: var(--muted);
+      font-size: 12.5px;
+      margin: -0.25rem 0 0.9rem;
+      text-wrap: pretty;
+    }
+    .section-intro a { color: var(--magenta); text-decoration: none; }
+    .section-intro a:hover { color: var(--blue); text-decoration: underline; }
+    section ul {
+      list-style: none;
+      content-visibility: auto;
+      contain-intrinsic-size: auto 320px;
+    }
+    section li {
+      padding: 0.35rem 0;
+      display: flex;
+      align-items: baseline;
+      gap: 0.75rem;
+    }
     section li a {
       color: var(--fg);
       font-weight: 500;
@@ -341,63 +432,112 @@
       transform: translateY(-4px);
       min-width: 2ch;
     }
-    section li .desc { color: var(--muted); font-size: 13px; text-align: right; max-width: 44ch; }
-    @media (max-width: 640px) {
-      section li { flex-wrap: wrap; gap: 0 0.75rem; padding: 0.45rem 0; }
+    section li .desc {
+      color: var(--muted);
+      font-size: 13px;
+      flex: 0 1 44ch;
+      text-align: left;
+      text-wrap: pretty;
+    }
+    @media (max-width: 680px) {
+      section li { flex-wrap: wrap; gap: 0.1rem 0.75rem; padding: 0.5rem 0; }
       section li .dots { display: none; }
-      section li .desc { text-align: left; width: 100%; max-width: none; }
+      section li .desc { flex: 1 0 100%; max-width: none; }
     }
 
-    /* search dialog */
+    /* search dialog — native top-layer with @starting-style transitions */
     dialog {
       background: var(--panel);
       color: var(--fg);
       border: 1px solid var(--line);
-      border-radius: 10px;
-      padding: 1.25rem;
-      width: min(560px, calc(100vw - 2rem));
-      margin: 12vh auto auto;
+      border-radius: var(--radius-ui);
+      padding: 1.15rem;
+      width: min(580px, calc(100vw - 1.5rem));
+      max-height: calc(100dvh - 3rem);
+      margin: min(11vh, 5rem) auto auto;
+      opacity: 0;
+      transform: translateY(-6px);
+      transition:
+        opacity 0.14s ease,
+        transform 0.14s ease,
+        overlay 0.14s allow-discrete,
+        display 0.14s allow-discrete;
     }
-    dialog::backdrop { background: var(--backdrop); }
-    .search-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem; }
-    .search-header h2 { color: var(--fg); margin: 0; }
+    dialog[open] {
+      display: flex;
+      flex-direction: column;
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @starting-style {
+      dialog[open] {
+        opacity: 0;
+        transform: translateY(-6px);
+      }
+    }
+    dialog::backdrop {
+      background: var(--backdrop);
+      opacity: 0;
+      transition:
+        opacity 0.14s ease,
+        overlay 0.14s allow-discrete,
+        display 0.14s allow-discrete;
+    }
+    dialog[open]::backdrop { opacity: 1; }
+    @starting-style {
+      dialog[open]::backdrop { opacity: 0; }
+    }
+    .search-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.65rem; }
+    .search-header h2 { color: var(--fg); margin: 0; scroll-margin-top: 0; }
     .search-header h2::before { content: '/'; color: var(--blue); }
     .search-close {
       font: inherit;
-      font-size: 1.1rem;
-      background: none;
-      border: none;
+      font-size: 1rem;
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-ui);
       color: var(--muted);
       cursor: pointer;
-      padding: 0.1rem 0.5rem;
+      min-inline-size: 44px;
+      min-block-size: 44px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
-    .search-close:hover { color: var(--fg); }
+    .search-close:hover { color: var(--fg); border-color: var(--blue); }
     #searchInput {
       width: 100%;
       font: inherit;
-      padding: 0.6rem 0.75rem;
+      font-size: 15px;
+      padding: 0.65rem 0.8rem;
       background: var(--bg);
       border: 1px solid var(--line);
-      border-radius: 6px;
+      border-radius: var(--radius-ui);
       color: var(--fg);
-      margin-bottom: 0.75rem;
+      margin-bottom: 0.6rem;
     }
     #searchInput:focus { outline: 2px solid var(--blue); outline-offset: 0; }
     #searchInput::placeholder { color: var(--muted); }
-    #searchInfo { font-size: 12px; color: var(--muted); margin-bottom: 0.5rem; }
-    #searchResults { max-height: min(45vh, 350px); overflow-y: auto; list-style: none; }
+    #searchInfo { font-size: 12px; color: var(--muted); margin-bottom: 0.55rem; }
+    #searchResults { max-height: min(50dvh, 380px); overflow-y: auto; list-style: none; }
+    #searchResults li { margin-bottom: 0.25rem; }
     #searchResults a {
       display: block;
-      padding: 0.6rem 0.7rem;
-      border-radius: 6px;
+      padding: 0.6rem 0.75rem;
+      border-radius: var(--radius-ui);
+      border-left: 2px solid transparent;
       text-decoration: none;
-      margin-bottom: 0.25rem;
     }
-    #searchResults a:hover, #searchResults a:focus-visible { background: var(--panel2); }
+    #searchResults a:hover,
+    #searchResults li[aria-selected="true"] a {
+      background: var(--panel2);
+      border-left-color: var(--blue);
+    }
+    .sr-head { display: flex; justify-content: space-between; align-items: baseline; gap: 0.5rem; flex-wrap: wrap; }
     .sr-name { color: var(--blue); font-weight: 500; }
-    .sr-desc { color: var(--muted); font-size: 12.5px; }
+    .sr-desc { color: var(--muted); font-size: 12.5px; margin-top: 0.15rem; }
     .sr-cat { color: var(--magenta); font-size: 11px; }
-    mark { background: var(--yellow); color: var(--bg); border-radius: 2px; padding: 0 0.1em; }
+    mark { background: var(--yellow); color: var(--bg); border-radius: 2px; padding: 0 0.12em; }
 
     /* states */
     .loading, .error { text-align: center; padding: 3rem 1rem; color: var(--muted); }
@@ -408,22 +548,30 @@
       background: var(--blue);
       color: var(--bg);
       border: none;
-      padding: 0.5rem 1.25rem;
-      border-radius: 6px;
+      padding: 0.6rem 1.25rem;
+      min-block-size: 44px;
+      border-radius: var(--radius-ui);
       cursor: pointer;
     }
 
-    footer { color: var(--muted); font-size: 12px; border-top: 1px solid var(--panel); padding-top: 1.5rem; margin-top: 3rem; }
-    footer a { color: var(--magenta); text-decoration: none; }
-    footer a:hover { color: var(--blue); text-decoration: underline; }
+    .site-footer {
+      color: var(--muted);
+      font-size: 12px;
+      border-top: 1px solid var(--line);
+      padding-top: 1.5rem;
+      margin-top: 3rem;
+      text-wrap: pretty;
+    }
+    .site-footer a { color: var(--magenta); text-decoration: none; }
+    .site-footer a:hover { color: var(--blue); text-decoration: underline; }
 
-    /* desktop: emulate an Omarchy/Hyprland desktop (quattro: square corners,
-       2px accent border, 10px outer gaps, opaque 26px bar, no shadows) */
+    /* desktop: emulate an Omarchy/Hyprland Quattro desktop (square corners,
+       2px accent border, 10px outer gaps, opaque 30px bar, crisp 4px toolbar buttons) */
     .waybar, .statusline { display: none; }
     .desktop-shell, .window, .pane { display: contents; }
     @media (min-width: 1024px) {
       body {
-        height: 100vh;
+        height: 100dvh;
         overflow: hidden;
         display: flex;
         flex-direction: column;
@@ -444,11 +592,16 @@
         position: relative;
         flex-shrink: 0;
       }
-      .wb-left, .wb-right { display: flex; align-items: center; gap: 0.6rem; }
+      .wb-left, .wb-right { display: flex; align-items: center; gap: 0.45rem; }
       .wb-logo { color: var(--blue); }
       .wb-title { color: var(--fg); font-weight: 500; }
       .wb-center { position: absolute; left: 50%; transform: translateX(-50%); }
-      .wb-btn { font-size: 11px; padding: 0.15rem 0.7rem; }
+      .wb-btn {
+        font-size: 11px;
+        min-block-size: 22px;
+        padding: 0 0.6rem;
+        border-radius: var(--radius-bar);
+      }
 
       .desktop-shell { display: flex; flex: 1; min-height: 0; padding: 10px; }
       .window {
@@ -463,14 +616,18 @@
       }
       .pane { display: block; flex: 1; min-height: 0; overflow-y: auto; scroll-behavior: smooth; }
       .top-actions { display: none; }
-      .wrap { max-width: 860px; padding: 2.5rem 2rem 3rem; }
+      .wrap { max-width: 880px; padding: 2.5rem 2rem 3rem; }
+      .tab-btn, .copy-btn { min-block-size: 32px; }
+      .search-close { min-inline-size: 34px; min-block-size: 34px; }
+      h2 { scroll-margin-top: 1.5rem; }
 
       section li { scroll-margin-block: 6rem; padding-left: 0.5rem; padding-right: 0.5rem; margin-left: -0.5rem; margin-right: -0.5rem; border-radius: 2px; }
       section li.cursor { background: color-mix(in srgb, var(--fg) 8%, transparent); }
 
       .statusline {
         display: flex;
-        align-items: stretch;
+        align-items: center;
+        height: 28px;
         font-size: 12px;
         background: var(--panel);
         color: var(--fg-dim);
@@ -479,32 +636,34 @@
         padding: 0;
         flex-shrink: 0;
       }
-      .statusline > span { padding: 0.2rem 0.7rem; }
+      .statusline > span { padding: 0 0.7rem; height: 100%; display: inline-flex; align-items: center; }
       .sl-mode { background: var(--blue); color: var(--bg); font-weight: 700; }
       .sl-file { color: var(--fg); }
+      .sl-hint { color: var(--muted); font-size: 11px; }
       .sl-spacer { flex: 1; padding: 0; }
       .sl-theme { color: var(--magenta); }
-      .sl-pos, .sl-pct { color: var(--muted); }
+      .sl-pos, .sl-pct { color: var(--muted); font-variant-numeric: tabular-nums; }
     }
     @media (min-width: 1024px) and (prefers-reduced-motion: reduce) {
       .pane { scroll-behavior: auto; }
     }
 
-    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
     ::-webkit-scrollbar-track { background: var(--bg); }
-    ::-webkit-scrollbar-thumb { background: var(--panel2); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb { background: var(--line); border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
   </style>
 </head>
 <body>
   <a class="skip-link" href="#content">Skip to content</a>
 
-  <header class="waybar" aria-hidden="true">
-    <div class="wb-left"><span class="wb-logo">&#9684;</span><span class="wb-title">awesome-omarchy</span></div>
-    <div class="wb-center" id="clock"></div>
+  <header class="waybar" aria-label="Desktop toolbar">
+    <div class="wb-left"><span class="wb-logo" aria-hidden="true">&#9684;</span><span class="wb-title">awesome-omarchy</span></div>
+    <div class="wb-center" id="clock" aria-hidden="true"></div>
     <div class="wb-right">
-      <button class="btn wb-btn js-search">search <kbd>/</kbd></button>
-      <button class="btn wb-btn js-theme"><span class="js-theme-name">tokyo</span> <kbd>t</kbd></button>
-      <a class="btn wb-btn" href="https://github.com/aorumbayev/awesome-omarchy" target="_blank" rel="noopener">github ↗<span class="stars js-stars" hidden></span></a>
+      <button type="button" class="btn wb-btn js-search" aria-label="Search resources (shortcut: /)" title="Search resources (/ or Cmd/Ctrl+K)" aria-keyshortcuts="/ Control+k Meta+k">search <kbd>/</kbd></button>
+      <button type="button" class="btn wb-btn js-theme" aria-label="Change color theme (shortcut: t)" title="Change color theme (t)" aria-keyshortcuts="t"><span class="js-theme-name">tokyo</span> <kbd>t</kbd></button>
+      <a class="btn wb-btn" href="https://github.com/aorumbayev/awesome-omarchy" target="_blank" rel="noopener noreferrer" aria-label="Awesome Omarchy on GitHub">github ↗<span class="stars js-stars" hidden></span></a>
     </div>
   </header>
 
@@ -512,39 +671,46 @@
     <div class="window">
       <div class="pane" id="pane">
         <div class="wrap">
-          <header>
-            <nav class="top-actions" aria-label="Site actions">
-              <button class="btn js-search" id="searchBtn">search <kbd>/</kbd></button>
-              <button class="btn js-theme" id="themeBtn"><span class="js-theme-name" id="themeName">tokyo</span> <kbd>t</kbd></button>
-              <a class="btn" href="https://github.com/aorumbayev/awesome-omarchy" target="_blank" rel="noopener">github ↗<span class="stars js-stars" id="starCount" hidden></span></a>
-            </nav>
+          <nav class="top-actions" aria-label="Quick actions">
+            <div class="top-actions-group">
+              <button type="button" class="btn js-search" id="searchBtn" aria-label="Search resources" aria-keyshortcuts="/ Control+k Meta+k">search <kbd>/</kbd></button>
+              <button type="button" class="btn js-theme" id="themeBtn" aria-label="Change color theme" aria-keyshortcuts="t"><span class="js-theme-name" id="themeName">tokyo</span> <kbd>t</kbd></button>
+            </div>
+            <div class="top-actions-group">
+              <button type="button" class="btn btn-top" id="backToTopBtn" aria-label="Scroll back to top" hidden>↑ top</button>
+              <a class="btn" href="https://github.com/aorumbayev/awesome-omarchy" target="_blank" rel="noopener noreferrer" aria-label="Awesome Omarchy on GitHub">github ↗<span class="stars js-stars" id="starCount" hidden></span></a>
+            </div>
+          </nav>
 
+          <header class="hero-header">
             <p class="prompt" aria-hidden="true"><span class="user">omarchy@arch</span>:<span class="path">~/awesome</span>$ cat README.md</p>
             <h1>awesome-omarchy<span class="cursor" aria-hidden="true"></span></h1>
-            <p class="tagline">A curated list of awesome <em>Omarchy</em> themes, resources, and tools for the modern Arch Linux / Hyprland setup.</p>
+            <p class="tagline">Unofficial community directory for <a href="https://omarchy.org/" target="_blank" rel="noopener noreferrer">Omarchy</a> — Basecamp's opinionated Arch Linux / Hyprland setup. Curated themes, Quattro plugins, and developer tools.</p>
 
-            <div class="tabs" role="tablist" aria-label="Install method">
-              <button class="tab-btn" role="tab" id="tab-aur" aria-controls="pane-aur" aria-selected="true">aur</button>
-              <button class="tab-btn" role="tab" id="tab-unix" aria-controls="pane-unix" aria-selected="false" tabindex="-1">curl</button>
-              <button class="tab-btn" role="tab" id="tab-cargo" aria-controls="pane-cargo" aria-selected="false" tabindex="-1">cargo</button>
-              <button class="tab-btn" role="tab" id="tab-win" aria-controls="pane-win" aria-selected="false" tabindex="-1">windows</button>
+            <div class="install-block">
+              <div class="tabs" role="tablist" aria-label="Install the awsomarchy directory TUI">
+                <button type="button" class="tab-btn" role="tab" id="tab-aur" aria-controls="pane-aur" aria-selected="true">aur</button>
+                <button type="button" class="tab-btn" role="tab" id="tab-unix" aria-controls="pane-unix" aria-selected="false" tabindex="-1">curl</button>
+                <button type="button" class="tab-btn" role="tab" id="tab-cargo" aria-controls="pane-cargo" aria-selected="false" tabindex="-1">cargo</button>
+                <button type="button" class="tab-btn" role="tab" id="tab-win" aria-controls="pane-win" aria-selected="false" tabindex="-1">windows</button>
+              </div>
+              <div class="tab-pane" id="pane-aur" role="tabpanel" aria-labelledby="tab-aur" tabindex="0">
+                <div class="install"><span class="dollar" aria-hidden="true">$</span><code>yay -Sy awesome-omarchy-tui-bin</code><button type="button" class="copy-btn" aria-label="Copy AUR install command">[copy]</button></div>
+              </div>
+              <div class="tab-pane" id="pane-unix" role="tabpanel" aria-labelledby="tab-unix" tabindex="0" hidden>
+                <div class="install"><span class="dollar" aria-hidden="true">$</span><code>curl -fsSL https://tui.awesome-omarchy.com/install.sh | bash</code><button type="button" class="copy-btn" aria-label="Copy curl install command">[copy]</button></div>
+              </div>
+              <div class="tab-pane" id="pane-cargo" role="tabpanel" aria-labelledby="tab-cargo" tabindex="0" hidden>
+                <div class="install"><span class="dollar" aria-hidden="true">$</span><code>cargo install awesome-omarchy-tui</code><button type="button" class="copy-btn" aria-label="Copy cargo install command">[copy]</button></div>
+              </div>
+              <div class="tab-pane" id="pane-win" role="tabpanel" aria-labelledby="tab-win" tabindex="0" hidden>
+                <div class="install"><span class="dollar" aria-hidden="true">$</span><code>iwr https://tui.awesome-omarchy.com/install.ps1 | iex</code><button type="button" class="copy-btn" aria-label="Copy Windows install command">[copy]</button></div>
+              </div>
+              <p class="install-note">Optional TUI browser for this directory (not Omarchy OS) — run <code>awsomarchy</code> after install · <a href="https://tui.awesome-omarchy.com/" target="_blank" rel="noopener noreferrer">TUI docs</a> · <a href="https://github.com/aorumbayev/awesome-omarchy-tui" target="_blank" rel="noopener noreferrer">source</a></p>
             </div>
-            <div class="tab-pane" id="pane-aur" role="tabpanel" aria-labelledby="tab-aur">
-              <div class="install"><span class="dollar" aria-hidden="true">$</span><code>yay -Sy awesome-omarchy-tui-bin</code><button class="copy-btn" aria-label="Copy install command">[copy]</button></div>
-            </div>
-            <div class="tab-pane" id="pane-unix" role="tabpanel" aria-labelledby="tab-unix" hidden>
-              <div class="install"><span class="dollar" aria-hidden="true">$</span><code>curl -fsSL https://tui.awesome-omarchy.com/install.sh | bash</code><button class="copy-btn" aria-label="Copy install command">[copy]</button></div>
-            </div>
-            <div class="tab-pane" id="pane-cargo" role="tabpanel" aria-labelledby="tab-cargo" hidden>
-              <div class="install"><span class="dollar" aria-hidden="true">$</span><code>cargo install awesome-omarchy-tui</code><button class="copy-btn" aria-label="Copy install command">[copy]</button></div>
-            </div>
-            <div class="tab-pane" id="pane-win" role="tabpanel" aria-labelledby="tab-win" hidden>
-              <div class="install"><span class="dollar" aria-hidden="true">$</span><code>iwr https://tui.awesome-omarchy.com/install.ps1 | iex</code><button class="copy-btn" aria-label="Copy install command">[copy]</button></div>
-            </div>
-            <p class="install-note">after installation, run the TUI with <code>awsomarchy</code></p>
           </header>
 
-          <main id="content">
+          <main id="content" tabindex="-1">
             <nav aria-label="Categories"><ul class="toc" id="toc"></ul></nav>
 
             <div id="categories">
@@ -552,62 +718,96 @@
             </div>
           </main>
 
-          <footer>
-            <p>built for the omarchy community · <a href="https://github.com/aorumbayev/awesome-omarchy" target="_blank" rel="noopener">contribute on github</a> · crafted by <a href="https://github.com/aorumbayev" target="_blank" rel="noopener">@aorumbayev</a></p>
+          <footer class="site-footer">
+            <p>built for the omarchy community · <a href="https://github.com/aorumbayev/awesome-omarchy/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer">submit a PR</a> · <a href="https://github.com/aorumbayev/awesome-omarchy" target="_blank" rel="noopener noreferrer">github</a> · crafted by <a href="https://github.com/aorumbayev" target="_blank" rel="noopener noreferrer">@aorumbayev</a></p>
           </footer>
         </div>
       </div>
-      <footer class="statusline" aria-hidden="true">
+
+      <div class="statusline" role="presentation" aria-hidden="true">
         <span class="sl-mode">NORMAL</span>
-        <span class="sl-file"> README.md</span>
+        <span class="sl-file">README.md</span>
+        <span class="sl-hint">j/k move · gg/G jump · / search · t theme</span>
         <span class="sl-spacer"></span>
         <span class="sl-theme"><span class="js-theme-name">tokyo</span></span>
         <span class="sl-pos" id="slPos">0/0</span>
         <span class="sl-pct" id="slPct">0%</span>
-      </footer>
+      </div>
     </div>
   </div>
 
   <dialog id="searchDialog" aria-label="Search resources">
     <div class="search-header">
       <h2>search</h2>
-      <button class="search-close" id="searchClose" aria-label="Close search">✕</button>
+      <button type="button" class="search-close" id="searchClose" aria-label="Close search">✕</button>
     </div>
-    <input type="search" id="searchInput" placeholder="search themes, tools, projects…" autocomplete="off" aria-describedby="searchInfo">
-    <p id="searchInfo" role="status">type to search across all categories</p>
-    <ul id="searchResults"></ul>
+    <input
+      type="search"
+      id="searchInput"
+      role="combobox"
+      aria-expanded="false"
+      aria-controls="searchResults"
+      aria-describedby="searchInfo"
+      placeholder="search themes, plugins, tools, categories…"
+      autocomplete="off"
+    >
+    <p id="searchInfo" role="status">type to search · ↑/↓ navigate · Enter to open ↗</p>
+    <ul id="searchResults" role="listbox" aria-label="Search results"></ul>
   </dialog>
 
   <script>
-    // README content placeholder (replaced by GitHub Actions)
+    // README content placeholder (replaced once by GitHub Actions)
     const README_CONTENT = '__README_CONTENT__';
+    const README_PLACEHOLDER = '__README_' + 'CONTENT__';
 
     const $ = id => document.getElementById(id);
     let allResources = [];
 
-    function slugify(t) { return t.toLowerCase().replace(/\s+/g, '-'); }
+    function slugify(t) { return t.toLowerCase().trim().replace(/[^a-z0-9\s-]/g, '').replace(/\s+/g, '-'); }
 
     function escapeHtml(t) {
       return t.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
     }
 
-    // Parse README markdown into ordered sections; anchor-only links (the Contents
-    // section) are dropped, and sections without external links never render.
+    function renderInlineLinks(t) {
+      return escapeHtml(t).replace(
+        /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g,
+        '<a href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
+      );
+    }
+
+    function decodeBase64Utf8(b64) {
+      const bin = atob(b64);
+      const bytes = Uint8Array.from(bin, c => c.charCodeAt(0));
+      return new TextDecoder().decode(bytes);
+    }
+
+    // Parse README markdown into ordered sections with optional intro prose;
+    // anchor-only links (Contents) are dropped.
     function parseReadme(md) {
       const sections = [];
       let current = null;
-      for (const line of md.split('\n')) {
+      for (const rawLine of md.split('\n')) {
+        const line = rawLine.trim();
         const header = line.match(/^## (.+)$/);
         if (header) {
-          current = { title: header[1].trim(), items: [] };
+          current = { title: header[1].trim(), intro: '', items: [] };
           sections.push(current);
           continue;
         }
-        if (current && line.startsWith('- [')) {
-          const m = line.match(/- \[([^\]]+)\]\(([^)]+)\)(?: - (.+))?/);
+        if (!current) continue;
+        if (line.startsWith('- [')) {
+          const m = line.match(/^- \[([^\]]+)\]\(([^)]+)\)(?:\s+-\s+(.+))?$/);
           if (m && !m[2].startsWith('#')) {
-            current.items.push({ name: m[1].trim(), url: m[2].trim(), desc: (m[3] || '').trim(), category: current.title });
+            current.items.push({
+              name: m[1].trim(),
+              url: m[2].trim(),
+              desc: (m[3] || '').trim(),
+              category: current.title,
+            });
           }
+        } else if (line && !current.items.length && !current.intro && !line.startsWith('#') && !line.startsWith('>') && !line.startsWith('-')) {
+          current.intro = line;
         }
       }
       return sections.filter(s => s.items.length);
@@ -620,32 +820,50 @@
         `<li><a href="#${slugify(s.title)}">${escapeHtml(s.title.toLowerCase())} <span class="n">${s.items.length}</span></a></li>`
       ).join('');
 
-      $('categories').innerHTML = sections.map(s => `
-        <section aria-labelledby="h-${slugify(s.title)}">
-          <h2 id="${slugify(s.title)}"><span id="h-${slugify(s.title)}">${escapeHtml(s.title.toLowerCase())}</span> <span class="count">${s.items.length}</span></h2>
+      $('categories').innerHTML = sections.map(s => {
+        const slug = slugify(s.title);
+        const isArchived = slug === 'archived';
+        const intro = s.intro || (isArchived ? 'Deprecated or unmaintained projects — kept for historical reference.' : '');
+        return `
+        <section aria-labelledby="h-${slug}"${isArchived ? ' class="is-archived"' : ''}>
+          <h2 id="${slug}"><span id="h-${slug}">${escapeHtml(s.title.toLowerCase())}</span> <span class="count">${s.items.length}</span></h2>
+          ${intro ? `<p class="section-intro">${renderInlineLinks(intro)}</p>` : ''}
           <ul>${s.items.map(i => `
             <li>
-              <a href="${escapeHtml(i.url)}" target="_blank" rel="noopener">${escapeHtml(i.name)}</a>
+              <a href="${escapeHtml(i.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(i.name)}</a>
               <span class="dots" aria-hidden="true"></span>
               <span class="desc">${escapeHtml(i.desc)}</span>
             </li>`).join('')}
           </ul>
-        </section>`).join('');
+        </section>`;
+      }).join('');
 
       setCursor(0, { scroll: false });
+
+      // Honor JSON-LD SearchAction /?q=<term> deep link
+      const initialQ = new URLSearchParams(location.search).get('q');
+      if (initialQ && initialQ.trim()) {
+        openSearch();
+        input.value = initialQ.trim();
+        search(initialQ.trim());
+      }
     }
 
     async function loadContent() {
-      if (README_CONTENT && README_CONTENT !== '__README_CONTENT__') {
-        try { render(parseReadme(atob(README_CONTENT))); return; }
-        catch (e) { console.warn('Failed to decode bundled content:', e); }
+      if (README_CONTENT && README_CONTENT !== README_PLACEHOLDER) {
+        try {
+          render(parseReadme(decodeBase64Utf8(README_CONTENT)));
+          return;
+        } catch (e) {
+          console.warn('Failed to decode bundled content:', e);
+        }
       }
       try {
         const res = await fetch('https://raw.githubusercontent.com/aorumbayev/awesome-omarchy/main/README.md');
         if (!res.ok) throw new Error('fetch failed');
         render(parseReadme(await res.text()));
       } catch (e) {
-        $('categories').innerHTML = '<div class="error" role="alert">failed to load content<br><button onclick="location.reload()">retry</button></div>';
+        $('categories').innerHTML = '<div class="error" role="alert">failed to load content<br><button type="button" onclick="location.reload()">retry</button></div>';
       }
     }
 
@@ -674,7 +892,7 @@
     setTheme(localStorage.getItem('theme') || 'tokyo-night');
     document.querySelectorAll('.js-theme').forEach(b => b.addEventListener('click', cycleTheme));
 
-    // Tabs (ARIA tabs pattern: arrow keys move + activate)
+    // ARIA Tabs (ArrowLeft/ArrowRight/Home/End)
     const tabs = [...document.querySelectorAll('.tab-btn')];
     function selectTab(tab) {
       tabs.forEach(t => {
@@ -688,8 +906,10 @@
     tabs.forEach((tab, i) => {
       tab.addEventListener('click', () => selectTab(tab));
       tab.addEventListener('keydown', e => {
-        if (e.key === 'ArrowRight') selectTab(tabs[(i + 1) % tabs.length]);
-        if (e.key === 'ArrowLeft') selectTab(tabs[(i - 1 + tabs.length) % tabs.length]);
+        if (e.key === 'ArrowRight') { e.preventDefault(); selectTab(tabs[(i + 1) % tabs.length]); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); selectTab(tabs[(i - 1 + tabs.length) % tabs.length]); }
+        else if (e.key === 'Home') { e.preventDefault(); selectTab(tabs[0]); }
+        else if (e.key === 'End') { e.preventDefault(); selectTab(tabs[tabs.length - 1]); }
       });
     });
 
@@ -703,47 +923,162 @@
       });
     });
 
-    // Search
-    const dialog = $('searchDialog'), input = $('searchInput'), results = $('searchResults'), info = $('searchInfo');
+    // Search with category indexing, beginner synonyms, keyboard nav & focus restoration
+    const dialog = $('searchDialog');
+    const input = $('searchInput');
+    const results = $('searchResults');
+    const info = $('searchInfo');
+    let searchMatches = [];
+    let activeResultIdx = -1;
+    let lastFocusBeforeDialog = null;
+
+    const SEARCH_SYNONYMS = {
+      'manual': ['documentation', 'guide', 'install'],
+      'getting started': ['documentation', 'tutorial', 'install', 'official'],
+      'beginner': ['documentation', 'tutorial', 'guide', 'official'],
+      'quickstart': ['documentation', 'tutorial', 'install'],
+      'docs': ['documentation', 'manual', 'guide'],
+    };
 
     function highlight(text, q) {
       const esc = escapeHtml(text);
       const safe = escapeHtml(q).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-      return esc.replace(new RegExp(`(${safe})`, 'gi'), '<mark>$1</mark>');
+      return safe ? esc.replace(new RegExp(`(${safe})`, 'gi'), '<mark>$1</mark>') : esc;
+    }
+
+    function setActiveResult(idx) {
+      const rows = [...results.querySelectorAll('li[role="option"]')];
+      if (!rows.length) {
+        activeResultIdx = -1;
+        input.removeAttribute('aria-activedescendant');
+        return;
+      }
+      activeResultIdx = (idx + rows.length) % rows.length;
+      rows.forEach((li, i) => li.setAttribute('aria-selected', i === activeResultIdx ? 'true' : 'false'));
+      const activeEl = rows[activeResultIdx];
+      input.setAttribute('aria-activedescendant', activeEl.id);
+      activeEl.scrollIntoView({ block: 'nearest' });
     }
 
     function search(q) {
-      if (!q.trim()) {
+      const trimmed = q.trim();
+      if (!trimmed) {
+        searchMatches = [];
+        activeResultIdx = -1;
         results.innerHTML = '';
-        info.textContent = 'type to search across all categories';
+        input.setAttribute('aria-expanded', 'false');
+        input.removeAttribute('aria-activedescendant');
+        info.textContent = 'type to search · ↑/↓ navigate · Enter to open ↗';
         return;
       }
-      const lq = q.toLowerCase();
-      const matches = allResources.filter(r => r.name.toLowerCase().includes(lq) || r.desc.toLowerCase().includes(lq));
-      info.textContent = matches.length ? `${matches.length} result${matches.length > 1 ? 's' : ''}` : 'no results';
-      results.innerHTML = matches.slice(0, 50).map(r => `
-        <li><a href="${escapeHtml(r.url)}" target="_blank" rel="noopener">
-          <span class="sr-name">${highlight(r.name, q)}</span><br>
-          <span class="sr-desc">${highlight(r.desc, q) || 'no description'}</span><br>
-          <span class="sr-cat">${escapeHtml(r.category.toLowerCase())}</span>
-        </a></li>`).join('');
+      const lq = trimmed.toLowerCase();
+      const terms = [lq];
+      for (const [alias, targets] of Object.entries(SEARCH_SYNONYMS)) {
+        if (lq.length >= 4 && (lq.includes(alias) || alias.includes(lq))) {
+          terms.push(...targets);
+        }
+      }
+      const matches = allResources.filter(r => {
+        const nameL = r.name.toLowerCase();
+        const descL = r.desc.toLowerCase();
+        const catL = r.category.toLowerCase();
+        return terms.some(t => nameL.includes(t) || descL.includes(t) || catL.includes(t));
+      });
+      matches.sort((a, b) => {
+        const rank = r => {
+          if (r.name.toLowerCase().includes(lq)) return 0;
+          if (r.desc.toLowerCase().includes(lq)) return 1;
+          if (r.category.toLowerCase().includes(lq)) return 2;
+          return 3;
+        };
+        return rank(a) - rank(b);
+      });
+
+      searchMatches = matches.slice(0, 50);
+      const countText = matches.length > 50 ? `${matches.length} results (showing top 50)` : `${matches.length} result${matches.length === 1 ? '' : 's'}`;
+      info.textContent = matches.length ? `${countText} · ↑/↓ navigate · Enter to open ↗` : 'no results';
+      input.setAttribute('aria-expanded', searchMatches.length ? 'true' : 'false');
+
+      results.innerHTML = searchMatches.map((r, idx) => `
+        <li id="sr-opt-${idx}" role="option" aria-selected="${idx === 0 ? 'true' : 'false'}">
+          <a href="${escapeHtml(r.url)}" target="_blank" rel="noopener noreferrer" tabindex="-1">
+            <div class="sr-head">
+              <span class="sr-name">${highlight(r.name, trimmed)}</span>
+              <span class="sr-cat">${highlight(r.category.toLowerCase(), trimmed)}</span>
+            </div>
+            <div class="sr-desc">${highlight(r.desc, trimmed) || 'no description'}</div>
+          </a>
+        </li>`).join('');
+
+      if (searchMatches.length) {
+        setActiveResult(0);
+      } else {
+        activeResultIdx = -1;
+        input.removeAttribute('aria-activedescendant');
+      }
     }
 
     let searchTimer;
     input.addEventListener('input', e => {
       clearTimeout(searchTimer);
-      searchTimer = setTimeout(() => search(e.target.value), 150);
+      searchTimer = setTimeout(() => search(e.target.value), 120);
     });
 
-    function openSearch() { dialog.showModal(); input.focus(); }
-    document.querySelectorAll('.js-search').forEach(b => b.addEventListener('click', openSearch));
+    input.addEventListener('keydown', e => {
+      if (e.key === 'Escape') {
+        e.preventDefault();
+        dialog.close();
+      } else if (e.key === 'ArrowDown' && searchMatches.length) {
+        e.preventDefault();
+        setActiveResult(activeResultIdx + 1);
+      } else if (e.key === 'ArrowUp' && searchMatches.length) {
+        e.preventDefault();
+        setActiveResult(activeResultIdx - 1);
+      } else if (e.key === 'Enter' && activeResultIdx >= 0 && searchMatches[activeResultIdx]) {
+        e.preventDefault();
+        window.open(searchMatches[activeResultIdx].url, '_blank', 'noopener,noreferrer');
+      }
+    });
+
+    results.addEventListener('mousemove', e => {
+      const li = e.target.closest('li[role="option"]');
+      if (!li) return;
+      const idx = Number(li.id.replace('sr-opt-', ''));
+      if (!Number.isNaN(idx) && idx !== activeResultIdx) setActiveResult(idx);
+    });
+
+    function openSearch(trigger) {
+      lastFocusBeforeDialog = trigger || document.activeElement;
+      if (!dialog.open) dialog.showModal();
+      input.focus();
+    }
+
+    document.querySelectorAll('.js-search').forEach(b => b.addEventListener('click', () => openSearch(b)));
     $('searchClose').addEventListener('click', () => dialog.close());
     dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
-    dialog.addEventListener('close', () => { input.value = ''; search(''); });
+    dialog.addEventListener('close', () => {
+      input.value = '';
+      search('');
+      if (lastFocusBeforeDialog && typeof lastFocusBeforeDialog.focus === 'function') {
+        lastFocusBeforeDialog.focus();
+      }
+      lastFocusBeforeDialog = null;
+    });
 
-    // --- desktop chrome: waybar clock, lazyvim-style cursor (desktop only) ---
+    // Mobile back-to-top button visibility
+    const backToTopBtn = $('backToTopBtn');
     const desktopMq = matchMedia('(min-width: 1024px)');
+    function updateBackToTop() {
+      if (desktopMq.matches) { backToTopBtn.hidden = true; return; }
+      backToTopBtn.hidden = window.scrollY < 420;
+    }
+    window.addEventListener('scroll', updateBackToTop, { passive: true });
+    window.addEventListener('resize', updateBackToTop, { passive: true });
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    });
 
+    // --- desktop chrome: waybar clock, lazyvim-style cursor ---
     function tickClock() {
       const d = new Date();
       $('clock').textContent = `${d.toLocaleDateString('en-US', { weekday: 'long' })} ${d.toTimeString().slice(0, 5)}`;
@@ -751,8 +1086,6 @@
     tickClock();
     setInterval(tickClock, 10000);
 
-    // Lazyvim-style cursor over the records: j/k/arrows move it,
-    // Enter opens, gg/G jump, pane scrolls to keep it in view.
     let cursor = 0;
     let gPending = false;
 
@@ -776,19 +1109,44 @@
       if (idx >= 0 && idx !== cursor) setCursor(idx, { scroll: false });
     });
 
-    // TOC jump: let the anchor scroll, then park the cursor on that section's first record
+    // TOC jump: scroll cleanly to section and park cursor without race
     $('toc').addEventListener('click', e => {
       const a = e.target.closest('a');
       if (!a) return;
-      const section = document.getElementById(a.getAttribute('href').slice(1))?.closest('section');
-      const first = section?.querySelector('li');
-      if (first) setTimeout(() => setCursor(items().indexOf(first), { scroll: false }), 60);
+      const targetId = a.getAttribute('href').slice(1);
+      const heading = document.getElementById(targetId);
+      const first = heading?.closest('section')?.querySelector('li');
+      if (first) {
+        const idx = items().indexOf(first);
+        const scroller = desktopMq.matches ? $('pane') : window;
+        let settled = false;
+        const sync = () => {
+          if (settled) return;
+          settled = true;
+          setCursor(idx, { scroll: false });
+        };
+        scroller.addEventListener('scrollend', sync, { once: true });
+        setTimeout(sync, 500);
+      }
     });
 
     document.addEventListener('keydown', e => {
-      if (dialog.open || document.activeElement.tagName === 'INPUT') return;
+      if (dialog.open) return;
+      const ae = document.activeElement;
+      const typing = ae && (ae.tagName === 'INPUT' || ae.tagName === 'TEXTAREA' || ae.isContentEditable);
+
+      // Cmd/Ctrl+K opens search anywhere
+      if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
+        e.preventDefault();
+        openSearch(ae);
+        return;
+      }
+
+      // Never intercept browser shortcuts (Ctrl+T, Cmd+R, Alt+Arrow, etc.)
+      if (typing || e.ctrlKey || e.metaKey || e.altKey) return;
+
       const k = e.key;
-      if (k === '/') { e.preventDefault(); openSearch(); }
+      if (k === '/') { e.preventDefault(); openSearch(ae); }
       else if (k === 't') cycleTheme();
       else if (k === 'j' || k === 'ArrowDown') { e.preventDefault(); setCursor(cursor + 1); }
       else if (k === 'k' || k === 'ArrowUp') { e.preventDefault(); setCursor(cursor - 1); }
@@ -798,10 +1156,9 @@
         else { gPending = true; setTimeout(() => { gPending = false; }, 500); }
       }
       else if (k === 'Enter') {
-        const ae = document.activeElement;
         if (ae && (ae.tagName === 'A' || ae.tagName === 'BUTTON')) return;
         const a = items()[cursor]?.querySelector('a');
-        if (a) { e.preventDefault(); window.open(a.href, '_blank', 'noopener'); }
+        if (a) { e.preventDefault(); window.open(a.href, '_blank', 'noopener,noreferrer'); }
       }
     });
 
@@ -811,7 +1168,7 @@
         const text = new Intl.NumberFormat('en', { notation: 'compact' }).format(d.stargazers_count);
         document.querySelectorAll('.js-stars').forEach(el => { el.textContent = text; el.hidden = false; });
       })
-      .catch(() => {}); // badge stays hidden if rate-limited or offline
+      .catch(() => {});
 
     loadContent();
   </script>

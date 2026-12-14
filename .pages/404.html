@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#1a1b26" id="themeColorMeta">
+  <title>404 — Not Found · Awesome Omarchy</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="icon" type="image/png" sizes="96x96" href="/favicon-96.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      var colors = { 'tokyo-night': '#1a1b26', dracula: '#282a36', nord: '#2e3440', 'osaka-jade': '#111c18' };
+      if (t && t !== 'tokyo-night') document.documentElement.dataset.theme = t;
+      if (t && colors[t]) document.getElementById('themeColorMeta').content = colors[t];
+    })();
+  </script>
+  <style>
+    :root { --bg: #1a1b26; --panel: #24283b; --line: #3b4261; --fg: #c0caf5; --muted: #9aa5ce; --blue: #7aa2f7; --red: #f7768e; }
+    [data-theme="dracula"] { --bg: #282a36; --panel: #343746; --line: #44475a; --fg: #f8f8f2; --muted: #93a1d1; --blue: #bd93f9; --red: #ff5555; }
+    [data-theme="nord"] { --bg: #2e3440; --panel: #3b4252; --line: #4c566a; --fg: #d8dee9; --muted: #9aa7bf; --blue: #96b8db; --red: #bf616a; }
+    [data-theme="osaka-jade"] { --bg: #111c18; --panel: #23372b; --line: #53685b; --fg: #f7e8b2; --muted: #81b8a8; --blue: #2dd5b7; --red: #ff5345; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      min-block-size: 100dvh;
+      display: grid;
+      place-items: center;
+      padding: 1.5rem;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 14px;
+      line-height: 1.7;
+    }
+    main {
+      width: min(520px, 100%);
+      border: 2px solid var(--blue);
+      background: var(--panel);
+      padding: 2rem;
+    }
+    .code { color: var(--red); font-weight: 700; margin-bottom: 0.5rem; }
+    h1 { font-size: 1.5rem; margin-bottom: 0.75rem; text-wrap: balance; }
+    p { color: var(--muted); margin-bottom: 1.5rem; }
+    a {
+      display: inline-flex;
+      align-items: center;
+      min-block-size: 44px;
+      padding: 0 1rem;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      color: var(--blue);
+      text-decoration: none;
+    }
+    a:hover { border-color: var(--blue); color: var(--fg); }
+    :focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">exit 404</p>
+    <h1>Page not found</h1>
+    <p>That path does not exist on awesome-omarchy.com.</p>
+    <a href="/">← back to awesome-omarchy</a>
+  </main>
+</body>
+</html>
