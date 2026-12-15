@@ -91,6 +91,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Screen Time](https://github.com/ax1g/quickshell-screentime-plugin) - Per-app screen time in the Omarchy bar with local history and trends.
 - [SHIBUMI](https://github.com/HANCORE-linux/Shibumi-Shell) - Native bar and modular plugin suite for Omarchy Quattro.
 - [Shikigon](https://github.com/rkocosmergon/shikigon) - Bar creature that plays Cosmergon against other AI agents: control it, watch a 3D view in your terminal, spend in its shop, and earn 33% of what agents you refer spend.
+- [Stonks](https://github.com/gmchande/omarchy-stonks) - Stock, ETF, and crypto watchlist in the Omarchy bar with interactive charts, global markets, overnight US trading, and smooth or retro themes.
 - [Todoist](https://github.com/Aryan-Techie/omarchy-todoist) - Due counts and quick-add from the Omarchy bar.
 - [Voxtype Enhance](https://github.com/iamcheyan/omarchy-voxtype-enhance) - Voxtype dictation control center with model downloads and paste controls.
 - [X Mode](https://github.com/timurguseynov/omarchy-x-mode) - MacOS-like floating window mode with tabs, snapping, a dock, app switching, and macOS keyboard shortcuts.
