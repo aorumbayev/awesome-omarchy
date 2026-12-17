@@ -52,6 +52,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Claude Usage](https://github.com/mryll/claudebar) - Claude Code session, weekly, and per-model usage limits in the Omarchy bar.
 - [Command Bar](https://github.com/Saikomantisu/omarchy-commandbar) - Spotlight-style command bar for launching apps, switching windows, finding files, and calculating currency and unit conversions.
 - [Dock](https://github.com/rosakodu/omarchy-dock) - Animated application dock for Omarchy Quattro with Hyprland window tracking.
+- [Exposé](https://github.com/kristofferR/omarchy-expose) - Mission Control and App Exposé for Omarchy with live window previews, search, Quick Look, hot corners, and trackpad gestures.
 - [Fathom](https://github.com/mtolhuys/fathom) - Depth-based Alt+Tab that orders windows by recency, with a map of every workspace.
 - [GitHub](https://github.com/robzolkos/omarchy-github) - Keyboard-friendly GitHub inbox for notifications, reviews, PRs, and Actions.
 - [Home Assistant](https://github.com/konradk/hass) - View and control Home Assistant devices from the Omarchy bar.
