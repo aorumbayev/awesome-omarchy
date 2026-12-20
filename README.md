@@ -45,6 +45,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Activity Monitor](https://github.com/stappmus/omarchy-activity-monitor) - Lightweight CPU, memory, GPU, storage, and process glance for Omarchy Quattro.
 - [AI Usage](https://github.com/akitaonrails/ai-usagebar) - Multi-provider AI plan usage and balances in a native Omarchy Quattro panel.
 - [AirPods](https://github.com/thisisgm/omarchy-pods) - Battery, listening mode, and noise-control widgets for connected AirPods.
+- [Background Lock](https://github.com/xiaowei2479-crypto/omarchy-background-lock) - Sunrise/sunset theme scheduler that locks a chosen wallpaper to each day/night period, so it survives manual theme switches.
 - [Backstory](https://github.com/RidgetopAi/backstory) - Local memory for AI coding agents (Claude Code, Codex, Hermes, Pi), with a panel showing where each project left off and what needs you.
 - [Beam](https://github.com/eyadsibai/beam-tv) - Control LG, Samsung and Android TVs from the bar, cast videos to them, and use the TV as a wireless 4K monitor.
 - [Calendar](https://github.com/tmn73/omarchy-calendar) - Next Google Calendar event in the Omarchy bar with one-click meeting join.
