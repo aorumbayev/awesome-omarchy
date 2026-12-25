@@ -35,6 +35,7 @@ A curated list of Omarchy plugins, themes, resources, and tools.
 - [omarchy-nix](https://github.com/henrysipp/omarchy-nix) - NixOS version of Omarchy with declarative configuration.
 - [omarchy-on-cachyos](https://github.com/mroboff/omarchy-on-cachyos) - Installation script for Omarchy on top of CachyOS.
 - [omarchy-titus](https://github.com/ChrisTitusTech/omarchy-titus) - Chris Titus Tech's customized version of Omarchy.
+- [try-omarchy-windows](https://github.com/ahmed-abdelaziz-dev/try-omarchy-windows) - Experience the Omarchy tiling window manager setup on Windows.
 - [typecraft-dev/omarchy-supplement](https://github.com/typecraft-dev/omarchy-supplement) - Additional packages, dotfiles, and overrides to be used after installing Omarchy.
 
 ## Plugins
