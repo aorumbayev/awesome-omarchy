@@ -162,6 +162,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 
 - [alibaghernejad/waybar-privacy-dots](https://github.com/alibaghernejad/waybar-privacy-dots) - Privacy-first module for your Waybar status bar.
 - [CyphrRiot/ArchRiot](https://github.com/CyphrRiot/ArchRiot) - A curated Arch Linux experience inspired by Omarchy's philosophy.
+- [Dekko](https://github.com/Aryan-Techie/phonebox-dekko) - Turns an old phone into a touch panel for the desk that follows the Omarchy theme, with a widget for the bar.
 - [dougburks/ohmydebn](https://github.com/dougburks/ohmydebn) - A debonair Debian + Cinnamon setup inspired by Omarchy.
 - [j5onrf/dots](https://github.com/j5onrf/dots) - Hyprland dotfiles with Waybar and ML4W inspired by Omarchy aesthetics.
 - [omacloud](https://omacloud.dev) - Hosted Omarchy desktops on a cloud VM, streamed to Mac, Windows, iPad or Chromebook with Moonlight (paid).
