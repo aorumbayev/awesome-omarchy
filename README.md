@@ -103,6 +103,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [aether](https://github.com/bjarneo/aether) - Desktop theming toolkit that streamlines crafting Omarchy themes.
 - [awesome-omarchy-tui](https://github.com/aorumbayev/awesome-omarchy-tui) - Terminal UI for browsing awesome-omarchy repository content.
 - [clipboard-manager](https://github.com/Grenish/clipboard-manager) - Windows-like clipboard manager for Omarchy.
+- [Cloudmail](https://github.com/ferdousbhai/cloudmail) - Self-hosted HEY-style email on Cloudflare with a DMARC-verified Screener, native GTK4 desktop app, Omarchy bar widget, CLI, and remote MCP server.
 - [edit](https://github.com/mirarr-app/editt) - Beautiful image viewer and editor with Omarchy styling support.
 - [fastframe](https://github.com/crmne/fastframe) - Native Rust application framework with automatic Omarchy palette updates for egui apps.
 - [flutter_omarchy](https://github.com/aloisdeniel/flutter_omarchy) - Develop Flutter apps for Omarchy.
