@@ -65,6 +65,7 @@ Community plugins for [Omarchy Quattro](https://github.com/basecamp/omarchy/tree
 - [Mihomo](https://github.com/lijiawei0305-pixel/omarchy-mihomo-plugin) - Status-bar control panel for a standalone mihomo proxy core.
 - [Mihoro](https://github.com/huacnlee/omarchy-mihoro) - Mihomo/Clash.Meta proxy status, speed, and subscription switching for Omarchy.
 - [Mirador](https://github.com/sanjyay/Mirador) - Visual overview of workspaces and their windows.
+- [NordVPN](https://github.com/imurashka/omarchy-nordvpn) - VPN panel for the Omarchy bar with a live world map, search over countries and cities, specialty servers, pause, and the client's settings.
 - [Okomart](https://github.com/brianblakely/omarchy-plugins) - Storefront to browse, install, update, and remove Omarchy plugins.
 - [OmaCal](https://github.com/crmne/omacal) - Adds calendar events, quick add, reminders, and time tracking to the stock clock and calendar, with a HEY backend.
 - [OmaConnect](https://github.com/jitendradara12/omaconnect) - KDE Connect integration for SMS, clipboard, file sharing, and device commands.
